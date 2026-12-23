@@ -1,8 +1,14 @@
 node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/uploads/*
+!server/uploads/.gitkeep
+.env
+.DS_Store
+
+# Environment secrets
 .env
 .env.*
-!.env.example
-dist/
-*.log
-.DS_Store
-uploads/
+**/.env
+**/.env.*
